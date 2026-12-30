@@ -17,9 +17,8 @@
 }
 
 body {
-   background-color: black;
-   width: 100%;
-   height: 100vh;
+   min-width: 100%;
+   min-height: 100vh;
    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
 }
 
@@ -45,11 +44,12 @@ section#hero {
     position: relative;
     background: black url(../images/image/arthurhero.jpg) center center no-repeat;
     background-size: cover;
+    box-shadow: 0px 5px 8px 2px #00000074;
 }
 
 section#hero > h1 {
     font-family: var(--fonte_header), system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
-    font-size: 10em;
+    font-size: 9em;
     color: white;
     -webkit-text-fill-color: #ffffff;
     -webkit-text-stroke: 10px #000;
@@ -57,6 +57,11 @@ section#hero > h1 {
     text-align: center;
     position: relative;
     top: 75vh;
+    text-shadow: 11px -5px 5px #000000a3;
+}
+
+section#content {
+    padding: 30px 10px;
 }
 
 footer {
@@ -97,7 +102,7 @@ footer p > a:hover {
         background-image: url(../images/image/arthurherop.jpg);
     }
     section#hero > h1 {
-        font-size: 3em;
+        font-size: 3.2em;
     }
 
     footer > p {
