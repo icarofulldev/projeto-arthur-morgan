@@ -60,7 +60,9 @@ section#hero > h1 {
 }
 
 section#content {
+    max-width: 700px;
     padding: 30px 10px;
+    margin: 10px auto;
 }
 
 footer {
